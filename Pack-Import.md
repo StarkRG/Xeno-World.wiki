@@ -2,9 +2,8 @@
 
 ![](https://cdn.discordapp.com/attachments/247995452945858560/321116854380658690/eyJ1cmwiOiJodHRwczovL2kuaW1ndXIuY29tLzVFbUJKSGkucG5nIn0.png)
 
-
-
-![](https://cdn.discordapp.com/attachments/247995452945858560/321116870990102529/eyJ1cmwiOiJodHRwczovL2kuaW1ndXIuY29tL3FZbkN1eHEucG5nI![](https://cdn.discordapp.com/attachments/247995452945858560/321116870990102529/eyJ1cmwiOiJodHRwczovL2kuaW1ndXIuY29tL3FZbkN1eHEucG5nIn0.png)
+![]
+(https://cdn.discordapp.com/attachments/247995452945858560/321116870990102529/eyJ1cmwiOiJodHRwczovL2kuaW1ndXIuY29tL3FZbkN1eHEucG5nIn0.png)
 
 ## How to import the pack into MultiMC
 

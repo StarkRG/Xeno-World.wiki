@@ -4,6 +4,7 @@
 
 ![](https://cdn.discordapp.com/attachments/247995452945858560/321116870990102529/eyJ1cmwiOiJodHRwczovL2kuaW1ndXIuY29tL3FZbkN1eHEucG5nIn0.png)
 
+
 ## How to import the pack into MultiMC
 
 Create a new instance:
